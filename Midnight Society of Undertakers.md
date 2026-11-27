@@ -5,13 +5,6 @@
 >-  of monsters in cities b/c big bad
 is pushing them out of their homes
 
-> [!NOTE] Title
-> Contents
-
-
-Plot: 4 in monsters killing POCs in Philly (Sol)
-A # of monsters in cities b/c big bad
-is pushing them out of their homes
 - Evil God sending monsters away to weaken humanity and
 to get monster hunters -> leads 2nd wave against Trio
 
@@ -28,9 +21,9 @@ WANT:
 3. Hugo
 WANT:
 
-Other Societies: "The Institution" - BITE (City) Day of
+Other Societies: "The Institution" - BIP
 -> monsters needs to be studied and researched as science
--> monster hunters gifted/force - general tools/ weapons
+-> monster hunters gifted it - general tools/ weapons
 
 Magic System / Monsters
 - What? Alchemy stems from an unknown source, gives gifts
