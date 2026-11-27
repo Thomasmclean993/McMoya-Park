@@ -23,11 +23,13 @@ WANT:
 
 Other Societies: "The Institution" - BIP
 -> monsters needs to be studied and researched as science
--> monster hunters gifted it - general tools/ weapons
+-> monster hunters gifted item - general tools/ weapons
 
 Magic System / Monsters
 - What? Alchemy stems from an unknown source, gives gifts
-- How Trio receives powers from monsters
+- MSO Trio have to use alchemy
+- MSO Trio receives 
+- Trio receives powers from monsters
 Enchanted ent. permanent - Alchemy ingredients based on - Temporary
 a. Shadowed humanism
 b. Dinosaur -
