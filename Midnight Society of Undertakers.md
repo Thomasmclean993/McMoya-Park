@@ -32,9 +32,9 @@ Magic System / Monsters
 - Enhancement: permanent
 - Trio receives powers from monsters
  - Alchemy ingredients based on - Temporary
-a. Shadowed humanism
-b. Dinosaur -
-c. Lizard - only 2 or 3 exist that we know
+a. Standard/common
+b. uncommon
+c. Liminted - only 1000 or certain # made
 d. ? - never made again
 
 Unique - only 1 of its kind (all others has 1 unique) - 5
