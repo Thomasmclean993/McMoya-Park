@@ -28,9 +28,10 @@ Other Societies: "The Institution" - BIP
 Magic System / Monsters
 - What? Alchemy stems from an unknown source, gives gifts
 - MSO Trio have to use alchemy
-- MSO Trio receives 
+- MSO Trio receives incantations from monsters
+- Enhancement: permanent
 - Trio receives powers from monsters
-Enchanted ent. permanent - Alchemy ingredients based on - Temporary
+ - Alchemy ingredients based on - Temporary
 a. Shadowed humanism
 b. Dinosaur -
 c. Lizard - only 2 or 3 exist that we know
