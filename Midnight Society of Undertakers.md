@@ -35,6 +35,6 @@ Magic System / Monsters
 a. Standard/common
 b. uncommon
 c. Liminted - only 1000 or certain # made
-d. ? - never made again
+d. Rare - never made again
 
 Unique - only 1 of its kind (all others has 1 unique) - 5
