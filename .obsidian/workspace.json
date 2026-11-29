@@ -27,12 +27,12 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "Untitled 1.md",
+                "file": "_templates/Travel/Flight template.md",
                 "mode": "source",
                 "source": false
               },
               "icon": "lucide-file",
-              "title": "Untitled 1"
+              "title": "Flight template"
             }
           },
           {
@@ -220,11 +220,13 @@
   },
   "active": "e58457af5849770a",
   "lastOpenFiles": [
+    "Untitled 1.md",
+    "_templates/Travel/Flight template.md",
+    "_templates/Travel",
     "_templates/Monthly Budget.md",
     "Trips/Columbus Trip (Dec 23-27)/Columbus Trip (Dec 23-27).md",
     "Trips/Columbus Trip (Dec 23-27)/Untitled.md",
     "Untitled 2.md",
-    "Untitled 1.md",
     "Trips/Columbus Trip (Dec 23-27)",
     "Monthly Budget/Budget Dec-Jan.md",
     "Monthly Budget/Untitled.md",
