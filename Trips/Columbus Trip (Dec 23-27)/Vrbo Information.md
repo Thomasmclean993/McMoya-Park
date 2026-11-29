@@ -1,12 +1,13 @@
+#### Location and tags
+- [Vrbo Information](geo:) tag:hotel 
+- #hotel
 
-#### Rental locations and tags
-- [](geo:) tag:car
-- #rental
-
-#### Itinerary
-- `INPUT[date][:date]` at `INPUT[place][:place]`
-- `INPUT[time][:start]` to `INPUT[time][:end]` 
-- `BUTTON[add_itinerary]`  `BUTTON[remove_itinerary]`
+#### Info 
+- ) Breakfast included? 
+- @ check-in - 4
+- @ checkout - 
+- = Parking available - 
+- = Parking free - 
 #### Attachments
 - 
 
