@@ -4,53 +4,24 @@
     "type": "split",
     "children": [
       {
-        "id": "5259e741f1b24cd3",
+        "id": "543513e1ff0e8a89",
         "type": "tabs",
         "children": [
           {
-            "id": "c4c418b365f76a93",
+            "id": "88fc859886de2587",
             "type": "leaf",
             "state": {
               "type": "markdown",
               "state": {
-                "file": "_templates/Monthly Budget.md",
+                "file": "Trips/Columbus Trip (Dec 23-27)/Columbus Trip (Dec 23-27).md",
                 "mode": "source",
                 "source": false
               },
               "icon": "lucide-file",
-              "title": "Monthly Budget"
-            }
-          },
-          {
-            "id": "e58457af5849770a",
-            "type": "leaf",
-            "state": {
-              "type": "markdown",
-              "state": {
-                "file": "Untitled 1.md",
-                "mode": "source",
-                "source": false
-              },
-              "icon": "lucide-file",
-              "title": "Untitled 1"
-            }
-          },
-          {
-            "id": "6e94cb3cb7671d88",
-            "type": "leaf",
-            "state": {
-              "type": "markdown",
-              "state": {
-                "file": "Untitled 2.md",
-                "mode": "source",
-                "source": false
-              },
-              "icon": "lucide-file",
-              "title": "Untitled 2"
+              "title": "Columbus Trip (Dec 23-27)"
             }
           }
-        ],
-        "currentTab": 2
+        ]
       }
     ],
     "direction": "vertical"
@@ -208,42 +179,36 @@
   },
   "left-ribbon": {
     "hiddenItems": {
+      "github-sync:Sync with Remote": false,
       "switcher:Open quick switcher": false,
       "graph:Open graph view": false,
       "canvas:Create new canvas": false,
       "daily-notes:Open today's daily note": false,
       "templates:Insert template": false,
       "command-palette:Open command palette": false,
-      "bases:Create new base": false,
-      "github-sync:Sync with Remote": false
+      "bases:Create new base": false
     }
   },
-  "active": "6e94cb3cb7671d88",
+  "active": "88fc859886de2587",
   "lastOpenFiles": [
     "Untitled 2.md",
+    "Untitled 1.md",
+    "Monthly Budget/Budget Dec-Jan.md",
+    "_templates/Monthly Budget.md",
+    "Monthly Budget/Untitled.md",
+    "Monthly Budget/Monthly Budget.md",
+    "Trips/Orlando.md",
+    "Midnight Society of Undertakers.md",
     "Trips/Columbus Trip (Dec 23-27)/Untitled.md",
     "Trips/Columbus Trip (Dec 23-27)/Columbus Trip (Dec 23-27).md",
-    "Untitled 1.md",
-    "Trips/Columbus Trip (Dec 23-27)",
-    "Monthly Budget/Budget Dec-Jan.md",
-    "Monthly Budget/Untitled.md",
-    "Monthly Budget/Budget Template.md",
     "Untitled.md",
-    "_templates/Monthly Budget.md",
-    "Monthly Budget/Untitled 1.md",
     "_templates",
-    "Trips/Columbus(Dec 23 -27)/Untitled.md",
-    "Midnight Society of Undertakers.md",
-    "Trips/Columbus(Dec 23 -27)/Columbus(Dec 23 -27).md",
-    "Monthly Budget/Monthly Budget.md",
+    "Trips/Columbus Trip (Dec 23-27)",
     "Monthly Budget",
-    "Trips/Orlando.md",
-    "Trips/Columbus(Dec 23 -27)",
-    "Trips/Untitled.md",
-    "Trips/Orlanda.md",
     "README.md",
+    "Trips/Untitled.md",
+    "Welcome.md",
     "Trips/Orlando",
-    "Trips",
-    "Welcome.md"
+    "Trips"
   ]
 }
