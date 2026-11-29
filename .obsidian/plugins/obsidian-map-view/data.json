@@ -114,7 +114,8 @@
     "viewDisplayed": false,
     "linksDisplayed": false,
     "presetsDisplayed": false,
-    "editDisplayed": false
+    "editDisplayed": false,
+    "minimized": true
   },
   "mapControlsMinimized": false,
   "maxClusterRadiusPixels": 25,
