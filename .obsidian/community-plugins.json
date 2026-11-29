@@ -1,5 +1,8 @@
 [
   "folder-notes",
   "github-sync",
-  "obsidian-map-view"
+  "obsidian-map-view",
+  "obsidian-meta-bind-plugin",
+  "obsidian-tasks-plugin",
+  "obsidian-list-callouts"
 ]
