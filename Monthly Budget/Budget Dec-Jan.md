@@ -4,7 +4,7 @@ type: budget
 status: draft
 ---
 
-# Monthly Budget — November 2026
+# Monthly Budget — December 2026
 
 ## Income
 
