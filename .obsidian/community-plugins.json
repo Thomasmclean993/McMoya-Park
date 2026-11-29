@@ -6,5 +6,8 @@
   "obsidian-tasks-plugin",
   "obsidian-list-callouts",
   "obsidian-auto-link-title",
-  "automatic-table-of-contents"
+  "automatic-table-of-contents",
+  "obsidian-banners",
+  "obsidian-linter",
+  "tag-wrangler"
 ]
