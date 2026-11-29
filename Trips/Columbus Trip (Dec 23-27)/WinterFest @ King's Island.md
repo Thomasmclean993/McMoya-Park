@@ -1,6 +1,6 @@
 
 #### Location and tags
-- [WinterFest @ King's Island](geo:) `INPUT[event][:tags]` 
+- [WinterFest @ King's Island](geo:) INPUT[event][:tags]
 
 #### Itinerary
 - `INPUT[date][:date]` in `INPUT[place][:place]`
