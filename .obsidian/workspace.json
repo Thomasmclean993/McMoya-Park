@@ -30,8 +30,8 @@
                 "name": "Default",
                 "mapZoom": 8,
                 "mapCenter": {
-                  "lat": 39.9881263,
-                  "lng": -83.0328022
+                  "lat": 39.99395569397331,
+                  "lng": -83.03466796875001
                 },
                 "query": "",
                 "queryError": false,
