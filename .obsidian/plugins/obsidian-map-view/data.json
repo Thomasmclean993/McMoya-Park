@@ -110,7 +110,7 @@
     }
   ],
   "mapControlsSections": {
-    "filtersDisplayed": true,
+    "filtersDisplayed": false,
     "viewDisplayed": true,
     "linksDisplayed": false,
     "presetsDisplayed": false,
