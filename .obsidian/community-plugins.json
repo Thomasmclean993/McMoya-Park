@@ -4,5 +4,7 @@
   "obsidian-map-view",
   "obsidian-meta-bind-plugin",
   "obsidian-tasks-plugin",
-  "obsidian-list-callouts"
+  "obsidian-list-callouts",
+  "obsidian-auto-link-title",
+  "automatic-table-of-contents"
 ]
