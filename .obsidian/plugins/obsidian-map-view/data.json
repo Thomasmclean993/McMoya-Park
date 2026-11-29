@@ -127,7 +127,7 @@
   "mapSources": [
     {
       "name": "CartoDB",
-      "urlLight": "https://{s}.basemaps.cartocdn.com/rastertiles/voyager/{z}/{x}/{y}{r}.png",
+      "urlLight": "https://{s}.basemaps.cartocdn.com/rastertiles/voyager/{z}/{x}/{y}{r}.png?api_key",
       "preset": true
     }
   ],
