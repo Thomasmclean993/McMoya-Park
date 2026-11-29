@@ -111,7 +111,7 @@
   ],
   "mapControlsSections": {
     "filtersDisplayed": false,
-    "viewDisplayed": false,
+    "viewDisplayed": true,
     "linksDisplayed": false,
     "presetsDisplayed": false,
     "editDisplayed": false,
@@ -130,6 +130,12 @@
       "name": "CartoDB",
       "urlLight": "https://{s}.basemaps.cartocdn.com/rastertiles/voyager/{z}/{x}/{y}{r}.png?key=cb1_5i1z_1_18eae8aeadb706b0b1f89561",
       "preset": true
+    },
+    {
+      "name": "openstreetmap",
+      "urlLight": "https://tile.openstreetmap.org/{z}/{x}/{y}.png",
+      "maxZoom": 19,
+      "currentMode": "auto"
     }
   ],
   "frontMatterKey": "location",
