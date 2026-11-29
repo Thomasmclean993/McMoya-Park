@@ -3,8 +3,7 @@
 - #hotel
 
 #### Info 
-- ) Breakfast included? 
-- @ check-in - 4
+- @ check-in - 
 - @ checkout - 
 - = Parking available - 
 - = Parking free - 
