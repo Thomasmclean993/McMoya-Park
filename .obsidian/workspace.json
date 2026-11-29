@@ -27,12 +27,12 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "_templates/Travel/Tasks template.md.md",
+                "file": "Trips/Columbus Trip (Dec 23-27)/Columbus Trip (Dec 23-27).md",
                 "mode": "source",
                 "source": false
               },
               "icon": "lucide-file",
-              "title": "Tasks template.md"
+              "title": "Columbus Trip (Dec 23-27)"
             }
           },
           {
@@ -220,18 +220,19 @@
   },
   "active": "e58457af5849770a",
   "lastOpenFiles": [
-    "_templates/Travel/Restaurant template.md.md",
-    "_templates/Travel/Tasks template.md.md",
-    "_templates/Travel/Rental template.md.md",
-    "_templates/Travel/Packing List template.md.md",
-    "_templates/Travel/Hotel template.md.md",
-    "_templates/Travel/Folder Overview template.md.md",
+    "Trips/Columbus Trip (Dec 23-27)/Untitled.md",
+    "_templates/Travel/Folder Overview template.md",
+    "_templates/Travel/Hotel template.md",
+    "_templates/Travel/Packing List template.md",
+    "_templates/Travel/Rental template.md",
+    "_templates/Travel/Restaurant template.md",
+    "_templates/Travel/Tasks template.md",
+    "_templates/Travel/Transit template.md",
     "_templates/Travel/Flight template.md",
     "Untitled 1.md",
     "_templates/Travel",
     "_templates/Monthly Budget.md",
     "Trips/Columbus Trip (Dec 23-27)/Columbus Trip (Dec 23-27).md",
-    "Trips/Columbus Trip (Dec 23-27)/Untitled.md",
     "Untitled 2.md",
     "Trips/Columbus Trip (Dec 23-27)",
     "Monthly Budget/Budget Dec-Jan.md",
@@ -251,7 +252,6 @@
     "Trips/Orlanda.md",
     "README.md",
     "Trips/Orlando",
-    "Trips",
-    "Welcome.md"
+    "Trips"
   ]
 }
