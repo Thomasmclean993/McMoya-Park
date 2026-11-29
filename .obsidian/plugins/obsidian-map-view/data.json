@@ -115,7 +115,7 @@
     "linksDisplayed": false,
     "presetsDisplayed": false,
     "editDisplayed": false,
-    "minimized": true
+    "minimized": false
   },
   "mapControlsMinimized": false,
   "maxClusterRadiusPixels": 25,
@@ -128,7 +128,7 @@
   "mapSources": [
     {
       "name": "CartoDB",
-      "urlLight": "https://{s}.basemaps.cartocdn.com/rastertiles/voyager/{z}/{x}/{y}{r}.png?api_key=cb1_5i1z_1_18eae8aeadb706b0b1f89561",
+      "urlLight": "https://{s}.basemaps.cartocdn.com/rastertiles/voyager/{z}/{x}/{y}{r}.png?key=cb1_5i1z_1_18eae8aeadb706b0b1f89561",
       "preset": true
     }
   ],
