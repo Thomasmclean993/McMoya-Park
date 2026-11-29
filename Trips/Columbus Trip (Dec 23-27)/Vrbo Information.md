@@ -26,9 +26,9 @@ Reminder, on the second floor there is the community room featuring the pool, po
 #### Getting Inside
 -- TBD
 
-
-
-
+#### Guest Access:  
+  
+With secure access, there is a deadbolt lock along with a lock box on the railing where you can easily access. Your lockbox will have 321 written on it.
 #### Attachments
 - 
 
