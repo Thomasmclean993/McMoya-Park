@@ -9,5 +9,6 @@
   "automatic-table-of-contents",
   "obsidian-banners",
   "obsidian-linter",
-  "tag-wrangler"
+  "tag-wrangler",
+  "dataview"
 ]
