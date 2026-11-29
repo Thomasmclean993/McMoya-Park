@@ -11,6 +11,13 @@ location: 39.9881227,-83.0327324
 - @ checkout - December 27, 11am
 - = Parking available - TBD
 - = Parking free - TBD
+
+#### Getting Inside
+-- TBD
+
+
+
+
 #### Attachments
 - 
 
