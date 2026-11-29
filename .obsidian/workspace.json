@@ -13,12 +13,12 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "Trips/Columbus Trip (Dec 23-27)/Vrbo Information.md",
+                "file": "Trips/Columbus Trip (Dec 23-27)/Columbus Trip (Dec 23-27).md",
                 "mode": "source",
                 "source": false
               },
               "icon": "lucide-file",
-              "title": "Vrbo Information"
+              "title": "Columbus Trip (Dec 23-27)"
             }
           }
         ]
@@ -192,11 +192,11 @@
   },
   "active": "c4c418b365f76a93",
   "lastOpenFiles": [
-    "Untitled.md",
+    "Trips/Columbus Trip (Dec 23-27)/WinterFest @ King's Island.md",
     "Trips/Columbus Trip (Dec 23-27)/Vrbo Information.md",
+    "Untitled.md",
     "_templates/Monthly Budget.md",
     "Trips/Columbus Trip (Dec 23-27)/Columbus Trip (Dec 23-27).md",
-    "Trips/Columbus Trip (Dec 23-27)/Untitled.md",
     "_templates/Travel/Event Template.md",
     "_templates/Travel/Folder Overview template.md",
     "_templates/Travel/Hotel template.md",
