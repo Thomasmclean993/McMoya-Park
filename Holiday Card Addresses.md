@@ -3,13 +3,13 @@
 	2. Bontisha McLean
 	3. Danyelle Hill: 1876 Bairsford Dr., Columbus, OH 43232
 	4. Ebony Leon: 
-	5. Elizabeth Silva Baeza: 2025 Nelson Ranch Loop, Cedar Park, TX 
+	5. Elizabeth Silva Baeza: 2025 Nelson Ranch Loop, Cedar Park, TX 78613
 	6. Faith McLean: 
 	7. Ms. Helen McLean: 
 	8.  Thomas C. McLean Sr: 
 	9.  Victor Hugo Silva: Las Rosas 4130 casa 11, Comuna de Maipú, Santiago de Chile
 
 - Friends:
-	1. 
+	1. Brandon Fadairo: 385 14th St., Unit 1208, Oakland, CA 
 	2. Isaac & Melissa: 5608 River St., Apt. 1017A, Lowville, NY 13367
 	3. 
