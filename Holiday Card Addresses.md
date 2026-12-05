@@ -10,6 +10,7 @@
 	9.  Victor Hugo Silva: Las Rosas 4130 casa 11, Comuna de Maipú, Santiago de Chile
 
 - Friends:
-	1. Brandon Fadairo: 385 14th St., Unit 1208, Oakland, CA 
+	1. Brandon Fadairo: 385 14th St., Unit 1208, Oakland, CA 94612
 	2. Isaac & Melissa: 5608 River St., Apt. 1017A, Lowville, NY 13367
-	3. 
+	3. Madi & Kel: 5031 Vore Ridge Rd., Athens, OH 45701
+	4. Nande Gilbert: 264 S. 18th St., Apt. 2B, Columbus, OH 43205
