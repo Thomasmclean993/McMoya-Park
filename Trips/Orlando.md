@@ -1,6 +1,7 @@
 Overview: 3rd Year Anniversary Trip
 
 ## Plan
-- # Plane Tickets
+## - # Plane Tickets
+	- 
 - 
 ## Notes
