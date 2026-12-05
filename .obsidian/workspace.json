@@ -194,6 +194,7 @@
   },
   "left-ribbon": {
     "hiddenItems": {
+      "obsidian-map-view:Open map view": false,
       "github-sync:Sync with Remote": false,
       "switcher:Open quick switcher": false,
       "graph:Open graph view": false,
