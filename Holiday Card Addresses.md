@@ -11,6 +11,7 @@
 
 - Friends:
 	1. Brandon Fadairo: 385 14th St., Unit 1208, Oakland, CA 94612
-	2. Isaac & Melissa: 5608 River St., Apt. 1017A, Lowville, NY 13367
-	3. Madi & Kel: 5031 Vore Ridge Rd., Athens, OH 45701
-	4. Nande Gilbert: 264 S. 18th St., Apt. 2B, Columbus, OH 43205
+	2. Diana Miller: 717 Alene Rd., Ambler, PA 19002
+	3. Isaac & Melissa: 5608 River St., Apt. 1017A, Lowville, NY 13367
+	4. Madi & Kel: 5031 Vore Ridge Rd., Athens, OH 45701
+	5. Nande Gilbert: 264 S. 18th St., Apt. 2B, Columbus, OH 43205
