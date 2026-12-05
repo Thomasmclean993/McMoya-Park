@@ -11,10 +11,12 @@
 
 - Friends:
 	1. Brandon Fadairo: 385 14th St., Unit 1208, Oakland, CA 94612
-	2. Ciara Cruder: 329
-	3. Diana Miller: 717 Alene Rd., Ambler, PA 19002
-	4. Isaac & Melissa: 5608 River St., Apt. 1017A, Lowville, NY 13367
-	5. Janet & Matt: 1662 Long Meadow Rd., Fort Myers, FL 33919
-	6. Madi & Kel: 5031 Vore Ridge Rd., Athens, OH 45701
-	7. Mike & Megan: 3585 Darbyshire Dr., Hilliard, OH 43026
-	8. Nande Gilbert: 264 S. 18th St., Apt. 2B, Columbus, OH 43205
+	2. Caroline Atwood:
+	3. Ciara Cruder: 3293 Bellowind Dr., Reynoldsburg, OH 43068
+	4. Diana Miller: 717 Alene Rd., Ambler, PA 19002
+	5. Isaac & Melissa: 5608 River St., Apt. 1017A, Lowville, NY 13367
+	6. Janet & Matt: 1662 Long Meadow Rd., Fort Myers, FL 33919
+	7. Madi & Kel: 5031 Vore Ridge Rd., Athens, OH 45701
+	8. Mike & Megan: 3585 Darbyshire Dr., Hilliard, OH 43026
+	9. Nande Gilbert: 264 S. 18th St., Apt. 2B, Columbus, OH 43205
+	10. Zac & Corrine Pulda Ratliff: 611 Windsor St., Marion, OH 43302
