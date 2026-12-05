@@ -1,6 +1,4 @@
-# Orlando
-
-> Trip notes for Orlanda.
+Overview: 3rd 
 
 ## Plan
 
