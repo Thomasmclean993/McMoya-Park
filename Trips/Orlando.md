@@ -3,4 +3,4 @@ Overview: 3rd Year Anniversary Trip
 ## Plan
 	- Dates: February 2-5th 
 	- Hotel: Dockside Inn
-	- Flight Info: 
+	- Flight Info: Frontier
