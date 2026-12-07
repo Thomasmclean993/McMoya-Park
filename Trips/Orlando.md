@@ -9,14 +9,7 @@ Overview: 3rd Year Anniversary Trip
 		- Departing:
 			- Feb 5th 8:54am $40
 
-Hotel Discount
-Epic Universe Discount 
-
-Lou - super star shuttle - 48 hours, 
-Discount package?
-Dillegence, professional and so kind
-
-$669.01 - 
-
+## Confirmation Codes:
 H4EAPTS1M - Hotel
 R90533U4 - Superstar Shuttle
+
