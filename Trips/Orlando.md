@@ -8,4 +8,4 @@ Overview: 3rd Year Anniversary Trip
 Hotel Discount
 Epic Universe Discount 
 
-Lou - super star shuttle 
+Lou - super star shuttle - 48 hours, 
