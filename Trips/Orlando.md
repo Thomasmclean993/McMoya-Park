@@ -5,7 +5,10 @@ Overview: 3rd Year Anniversary Trip
 		- 
 	- Hotel: Dockside Inn
 	- Flight Info: Frontier
-		- A
+		- Arriving: 
+			- Feb 2th - 8:02a
+		- Departing:
+			- Feb 5th 8:54am
 
 Hotel Discount
 Epic Universe Discount 
