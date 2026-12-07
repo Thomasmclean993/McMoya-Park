@@ -4,3 +4,6 @@ Overview: 3rd Year Anniversary Trip
 	- Dates: February 2-5th 
 	- Hotel: Dockside Inn
 	- Flight Info: Frontier
+
+Hotel Discount
+Epic Universe Discount 
